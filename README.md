@@ -52,7 +52,7 @@ blog/<category>/
 ├── README.md                       # Category-specific scope, structure, conventions
 └── <article-slug>/
     ├── article.md                  # The article (Markdown)
-    ├── sources/                    # Original inputs (HTML, transcripts, PDFs, ...)
+    ├── sources/                    # Original inputs (optional)
     ├── assets/                     # Images, diagrams (optional)
     └── code/                       # Code snippets, benchmarks (optional)
 ```
